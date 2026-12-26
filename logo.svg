@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">Wise House International School</title>
+  <desc id="desc">School lighthouse emblem above blue waves, with the motto Knowledge, Wisdom, Excellence.</desc>
+  <defs>
+    <path id="name-arc" d="M 112 91 C 164 9 436 9 488 91"/>
+    <path id="school-arc" d="M 157 126 C 203 74 397 74 443 126"/>
+  </defs>
+  <circle cx="300" cy="166" r="102" fill="none" stroke="#f58220" stroke-width="9"/>
+  <text fill="#101d57" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="3">
+    <textPath href="#name-arc" startOffset="50%" text-anchor="middle">WISE HOUSE</textPath>
+  </text>
+  <text fill="#101d57" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="1">
+    <textPath href="#school-arc" startOffset="50%" text-anchor="middle">INTERNATIONAL SCHOOL</textPath>
+  </text>
+  <path fill="#101d57" d="M270 105 300 83l30 22v8h-10v105h-40V113h-10z"/>
+  <path fill="#101d57" d="M283 213h34l11 13h-56z"/>
+  <path fill="#fff" d="M291 121h18v13h-18zm0 25h18v38c0 13-18 13-18 0z"/>
+  <path fill="#f58220" d="M329 106h42v27l-42-11z"/>
+  <path fill="#1750b5" d="M96 235c45-6 70-37 111-30 38 7 49 33 93 30 44-3 61-31 99-30 37 1 62 31 105 30-31 10-70 11-102 3-42-11-63 13-104 13s-59-23-100-14c-35 8-70 8-102-2z"/>
+  <path fill="#101d57" d="M111 239c41-2 66-25 98-22 37 3 53 23 92 21 40-2 59-22 94-21 34 1 57 19 91 22-34 3-60-11-91-11-36 0-55 23-94 24-38 1-56-21-91-22-31-1-58 13-99 9z"/>
+  <text x="300" y="264" fill="#101d57" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">KNOWLEDGE, WISDOM, EXCELLENCE</text>
+</svg>

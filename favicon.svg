@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="30" fill="#70b5f0"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#123e6c">W</text>
+  <circle cx="32" cy="32" r="30" fill="#f58220"/>
+  <path fill="#101d57" d="M24 22 32 15l8 7v3h-3v18h-10V25h-3z"/>
+  <path fill="#fff" d="M30 28h4v8a2 2 0 0 1-4 0z"/>
+  <path fill="#1750b5" d="M7 47c9 0 11-6 17-4 4 1 5 5 9 5s6-4 10-5c5-1 7 4 14 4-5 4-10 3-14 2-5-1-7 3-12 3s-7-4-12-3c-5 1-8 1-12-2z"/>
 </svg>
